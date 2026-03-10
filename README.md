@@ -121,9 +121,7 @@ See `requirements.txt` for all dependencies:
 - **seaborn** – Statistical visualization
 - **imbalanced-learn** – Handling imbalanced datasets
 
-## Recent Changes
 
-- **Removed Pregnancies feature** – The `Pregnancies` column has been excluded from the model to improve predictions and simplify user input
 
 ## Files Description
 
